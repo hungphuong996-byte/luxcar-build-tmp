@@ -1,0 +1,9 @@
+Package: com.luxcar.hud
+Name: LuxCarHUD
+Version: 5.5.0
+Architecture: iphoneos-arm64
+Description: Clean-room 3-Slot Reorderable CarPlay Dashboard (VietMap Live + YouTube + Google Maps), Smart Aspect Ratios, Real-Time Streaming Conversational AI & Live Web/FX/Memory Assistant for VinFast Lux A (iOS 15+ Rootless).
+Maintainer: LuxCar
+Author: LuxCar
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader

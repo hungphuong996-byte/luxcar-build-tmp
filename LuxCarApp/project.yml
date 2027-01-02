@@ -1,0 +1,59 @@
+name: LuxCarApp
+options:
+  bundleIdPrefix: com.luxcar
+  deploymentTarget:
+    iOS: "15.0"
+  xcodeVersion: "15.4"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    ENABLE_BITCODE: NO
+targets:
+  LuxCarApp:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+      - path: Core
+      - path: Modules
+      - path: CarPlay
+      - path: Phone
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.luxcar.app
+        INFOPLIST_FILE: Config/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Config/LuxCarApp.entitlements
+        MARKETING_VERSION: "3.7.0"
+        CURRENT_PROJECT_VERSION: "16"
+    dependencies:
+      - sdk: CarPlay.framework
+      - sdk: UIKit.framework
+      - sdk: WebKit.framework
+      - sdk: AVFoundation.framework
+      - sdk: MapKit.framework
+      - sdk: CoreLocation.framework
+      - sdk: Speech.framework
+      - sdk: Intents.framework
+      - sdk: IntentsUI.framework
+      - sdk: Security.framework
+  LuxCarAppTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: LuxCarApp
+schemes:
+  LuxCarApp:
+    build:
+      targets:
+        LuxCarApp: all
+        LuxCarAppTests: [test]
+    test:
+      targets:
+        - LuxCarAppTests

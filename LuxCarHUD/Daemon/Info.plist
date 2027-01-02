@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>com.luxcar.aid</string>
+	<key>CFBundleName</key>
+	<string>luxcard</string>
+	<key>CFBundleExecutable</key>
+	<string>luxcard</string>
+	<key>CFBundleVersion</key>
+	<string>4.0.0</string>
+	<key>CFBundleShortVersionString</key>
+	<string>4.0.0</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>LuxCar AI cần quyền Micro để nghe lệnh giọng nói tiếng Việt và tiếng Trung trên xe và iPhone.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>LuxCar AI sử dụng nhận diện giọng nói để chỉ đường, mở nhạc, tra cứu và phiên dịch thời gian thực.</string>
+</dict>
+</plist>

@@ -1,0 +1,10 @@
+{
+    entry = {
+        bundle = LuxCarHUDPrefs;
+        cell = PSLinkCell;
+        detail = LuxCarHUDRootListController;
+        icon = "";
+        isController = 1;
+        label = "LuxCar HUD";
+    };
+}

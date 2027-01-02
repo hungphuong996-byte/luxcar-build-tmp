@@ -1,0 +1,12 @@
+# Xcode & Build artifacts
+*.xcodeproj/
+*.xcworkspace/
+build/
+dist/
+DerivedData/
+.DS_Store
+
+# Theos build artifacts
+.theos/
+packages/
+obj/

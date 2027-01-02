@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>LuxCar v4.0 · All-in-One CarPlay &amp; Trợ lý AI Hệ Thống</string>
+			<key>footerText</key>
+			<string>Can thiệp trực tiếp CarPlay gốc (Google Maps + VIETMAP LIVE) và chạy dịch vụ Trợ lý AI hệ thống (luxcard) thay thế trực tiếp Siri cả trên xe lẫn ngoài xe — không cần cài app ngoài.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>key</key>
+			<string>enabled</string>
+			<key>label</key>
+			<string>Bật LuxCar HUD trên CarPlay</string>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>key</key>
+			<string>nativeCarPlayMode</string>
+			<key>label</key>
+			<string>Chế độ CarPlay gốc (Google Maps + VietMap)</string>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>default</key>
+			<integer>0</integer>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>key</key>
+			<string>primaryTopApp</string>
+			<key>label</key>
+			<string>Bản đồ ở NỬA TRÊN</string>
+			<key>validTitles</key>
+			<array>
+				<string>Google Maps (Trên) · VietMap Live (Dưới trái)</string>
+				<string>VietMap Live (Trên) · Google Maps (Dưới trái)</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<integer>0</integer>
+				<integer>1</integer>
+			</array>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Trợ lý AI Hệ Thống (Thay thế trực tiếp Siri)</string>
+			<key>footerText</key>
+			<string>Hỗ trợ phiên dịch song ngữ Việt - Trung thời gian thực, tra luật giao thông, thời tiết, chỉ đường và mở nhạc. Bỏ trống API Key sẽ tự đọc /var/mobile/Media/LuxCar/gemini_key.txt.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>key</key>
+			<string>enableSteeringWheelAI</string>
+			<key>label</key>
+			<string>Thay thế Siri trên CarPlay (Mic vô-lăng)</string>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>key</key>
+			<string>replaceSiriEverywhere</string>
+			<key>label</key>
+			<string>Thay thế Siri cả ngoài xe (trên iPhone)</string>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>key</key>
+			<string>assistantName</string>
+			<key>label</key>
+			<string>Tên trợ lý</string>
+			<key>placeholder</key>
+			<string>Vivi (hoặc VinFast, Javiz...)</string>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>key</key>
+			<string>userTitle</string>
+			<key>label</key>
+			<string>Cách gọi chủ nhân</string>
+			<key>placeholder</key>
+			<string>Anh Phương đẹp trai 20 ki lô mét</string>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>detail</key>
+			<string>LuxCarVoicePickerController</string>
+			<key>label</key>
+			<string>Chọn &amp; Nghe thử giọng đọc trợ lý</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>key</key>
+			<string>geminiAPIKey</string>
+			<key>label</key>
+			<string>Gemini API Key</string>
+			<key>placeholder</key>
+			<string>Tự đọc gemini_key.txt hoặc dán AIzaSy...</string>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Ứng dụng mặc định &amp; Địa điểm quen thuộc</string>
+			<key>footerText</key>
+			<string>Khi ra lệnh có nêu tên app (VD: Mở VietMap / Mở Spotify) AI sẽ ưu tiên app bạn nói. Nếu nói ngắn gọn sẽ dùng app mặc định bên dưới.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>default</key>
+			<integer>0</integer>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>key</key>
+			<string>defaultNavApp</string>
+			<key>label</key>
+			<string>App Dẫn đường mặc định</string>
+			<key>validTitles</key>
+			<array>
+				<string>Google Maps</string>
+				<string>VIETMAP LIVE</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<integer>0</integer>
+				<integer>1</integer>
+			</array>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>default</key>
+			<string>youtube</string>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>key</key>
+			<string>defaultMusicApp</string>
+			<key>label</key>
+			<string>App Nghe nhạc mặc định</string>
+			<key>validTitles</key>
+			<array>
+				<string>YouTube</string>
+				<string>Spotify</string>
+				<string>Zing MP3</string>
+				<string>Apple Music</string>
+				<string>NhacCuaTui</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<string>youtube</string>
+				<string>spotify</string>
+				<string>zingmp3</string>
+				<string>music</string>
+				<string>nhaccuatui</string>
+			</array>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>key</key>
+			<string>homeAddress</string>
+			<key>label</key>
+			<string>Địa chỉ Nhà riêng</string>
+			<key>placeholder</key>
+			<string>Nhập địa chỉ để nói "Đưa anh về nhà"</string>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>key</key>
+			<string>workAddress</string>
+			<key>label</key>
+			<string>Địa chỉ Công ty</string>
+			<key>placeholder</key>
+			<string>Nhập địa chỉ để nói "Đi làm"</string>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>key</key>
+			<string>favoritePlaces</string>
+			<key>label</key>
+			<string>Địa điểm quen khác</string>
+			<key>placeholder</key>
+			<string>VD: Quê: Hải Phòng; Quán quen: ...</string>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>key</key>
+			<string>customPersonaPrompt</string>
+			<key>label</key>
+			<string>Hướng dẫn riêng cho AI</string>
+			<key>placeholder</key>
+			<string>VD: Luôn trả lời vui vẻ, ưu tiên dịch Việt-Trung</string>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>App hiển thị trên CarPlay (giống CarBridge)</string>
+			<key>footerText</key>
+			<string>Chọn danh sách ứng dụng cài trên iPhone để LuxCar HUD &amp; Trợ lý AI nhận diện như ứng dụng mặc định trên CarPlay gốc và mở thẳng lên màn hình xe khi ra lệnh.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkCell</string>
+			<key>detail</key>
+			<string>LuxCarAppPickerController</string>
+			<key>label</key>
+			<string>Chọn danh sách ứng dụng hiển thị trên CarPlay</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Cảnh báo tốc độ &amp; VIETMAP LIVE</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>key</key>
+			<string>enableVietMapAlertBridge</string>
+			<key>label</key>
+			<string>Nhận cảnh báo Camera từ VIETMAP LIVE</string>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>key</key>
+			<string>enableOverspeedBeep</string>
+			<key>label</key>
+			<string>Bíp cảnh báo khi vượt quá tốc độ</string>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Chẩn đoán (Debug Log)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.luxcar.hud</string>
+			<key>key</key>
+			<string>enableDiagnosticDump</string>
+			<key>label</key>
+			<string>Ghi log CarPlay &amp; luxcard</string>
+			<key>PostNotification</key>
+			<string>com.luxcar.hud/prefsChanged</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>LuxCar HUD</string>
+</dict>
+</plist>
